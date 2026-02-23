@@ -33,7 +33,7 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-/* TODO 4: Menggunakan CSS Flexbox, ubah class .header agar judul h1 dan menu .nav-menu sejajar secara horizontal (kiri dan kanan layar) */
+/* TODO 4: Ubah class .header agar elemen di dalamnya sejajar secara horizontal */
 .header {
     background: rgba(255, 255, 255, 0.9);
     backdrop-filter: blur(10px);
@@ -125,7 +125,7 @@ body {
 }
 
 .watch-img {
-    width: 350px; /* Lebar tetap, menyebabkan gambar memotong layar HP <= 350px, disesuaikan di TODO 3 */
+    min-width: 350px;
     height: auto;
     border-radius: 24px;
     box-shadow: 0 20px 40px rgba(0,0,0,0.08);
@@ -150,7 +150,7 @@ body {
     letter-spacing: -0.01em;
 }
 
-/* TODO 5: Buat layout grid atau flexbox pada .features-grid agar masing-masing item tampil berjajar rapi ke samping pada layar desktop */
+/* TODO 5: Buat layout pada .features-grid agar masing-masing item tampil berjajar rapi ke samping pada layar desktop */
 .features-grid {
     /* Tambahkan styling layout di sini */
 }
@@ -214,8 +214,7 @@ body {
     }
 }
 
-/* TODO 6: Buat responsive layout (Media Query) untuk layar dengan lebar maksimal 768px (Mobile/Tablet). 
-   Ubah ukuran font huruf, dan buat agar flex/grid layout pada fitur menjadi vertikal (satu kolom) */
+/* TODO 6: Buat responsive layout (Media Query) untuk layar maksimal 768px (Mobile/Tablet) agar layout fitur menjadi vertikal (satu kolom) */
 
 /* Contoh memulai media query:
 @media (max-width: 768px) {
