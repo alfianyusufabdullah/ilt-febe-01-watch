@@ -101,7 +101,7 @@ body {
 
 .hero-text {
     flex: 1;
-    max-width: 500px;
+    min-width: 500px;
 }
 
 .hero-text h2 {
