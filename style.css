@@ -7,12 +7,13 @@ body {
     line-height: 1.6;
 }
 
-/* TODO 4: Menggunakan CSS Flexbox, ubah class .header agar judul h1 dan menu .nav-menu sejajar secara horizontal (kiri dan kanan layar) */
 .header {
     background-color: #2c3e50;
     color: #fff;
     padding: 20px;
-    /* Tambahkan properti flexbox di sini */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 .header h1 {
@@ -41,9 +42,24 @@ body {
 }
 
 .hero {
-    text-align: center;
+    display: flex; /* Bawaan desktop: menyamping */
+    align-items: center;
+    justify-content: space-between;
     padding: 60px 20px;
     background-color: #ecf0f1;
+}
+
+.hero-text {
+    width: 500px; /* Bawaan desktop: lebar tetap yang memotong layar HP */
+}
+
+/* TODO 4: Gambar .watch-img terlalu besar dan lebarnya tetap (500px), sehingga keluar layar di HP. 
+   Ubah parameter 'width: 500px;' menjadi 'max-width: 100%;' agar ukurannya lebih dinamis. */
+.watch-img {
+    width: 500px; 
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
 }
 
 .features-section {
@@ -53,17 +69,18 @@ body {
     text-align: center;
 }
 
-/* TODO 5: Buat layout grid atau flexbox pada .features-grid agar masing-masing item tampil berjajar rapi ke samping pada layar desktop */
 .features-grid {
     margin-top: 20px;
-    /* Tambahkan styling layout di sini */
+    display: flex; /* Bawaan desktop: menyamping */
+    gap: 20px;
 }
 
 .feature-item {
     background: #fff;
     border: 1px solid #ddd;
     padding: 20px;
-    margin: 10px;
+    flex: 1;
+    min-width: 250px; /* Bawaan desktop: tidak bisa mengecil di HP */
     border-radius: 8px;
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
@@ -80,11 +97,21 @@ body {
    MEDIA QUERIES (RESPONSIVENESS)
    ========================================= */
 
-/* TODO 6: Buat responsive layout (Media Query) untuk layar dengan lebar maksimal 768px (Mobile/Tablet). 
-   Ubah ukuran font huruf, dan buat agar flex/grid layout pada fitur menjadi vertikal (satu kolom) */
-
-/* Contoh memulai media query:
+/* TODO 5: Aktifkan (hilangkan komentar) blok Media Query berikut untuk layar maksimal 768px (Mobile/Tablet) */
+/*
 @media (max-width: 768px) {
-    ...
+*/
+
+    /* TODO 6: Buat agar elemen-elemen ini menumpuk ke bawah (kolom) di layar kecil.
+       Tambahkan 'flex-direction: column;' pada class .header, .hero, dan .features-grid.
+       Beri juga width: 100% pada .hero-text agar tidak lagi kaku 500px. */
+/*
+    .header, .hero, .features-grid {
+        
+    }
+    
+    .hero-text {
+        
+    }
 }
 */
