@@ -1,0 +1,90 @@
+/* Reset default margin dan padding */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* TODO 4: Menggunakan CSS Flexbox, ubah class .header agar judul h1 dan menu .nav-menu sejajar secara horizontal (kiri dan kanan layar) */
+.header {
+    background-color: #2c3e50;
+    color: #fff;
+    padding: 20px;
+    /* Tambahkan properti flexbox di sini */
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.nav-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-menu li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-menu a:hover {
+    color: #3498db;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #ecf0f1;
+}
+
+.features-section {
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+/* TODO 5: Buat layout grid atau flexbox pada .features-grid agar masing-masing item tampil berjajar rapi ke samping pada layar desktop */
+.features-grid {
+    margin-top: 20px;
+    /* Tambahkan styling layout di sini */
+}
+
+.feature-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.footer {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* =========================================
+   MEDIA QUERIES (RESPONSIVENESS)
+   ========================================= */
+
+/* TODO 6: Buat responsive layout (Media Query) untuk layar dengan lebar maksimal 768px (Mobile/Tablet). 
+   Ubah ukuran font huruf, dan buat agar flex/grid layout pada fitur menjadi vertikal (satu kolom) */
+
+/* Contoh memulai media query:
+@media (max-width: 768px) {
+    ...
+}
+*/
