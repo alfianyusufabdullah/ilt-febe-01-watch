@@ -125,7 +125,7 @@ body {
 }
 
 .watch-img {
-    width: 600px; /* Fixed width yang membuat teks terpotong di layar HP, akan diatur di TODO 3 */
+    width: 350px; /* Lebar tetap, menyebabkan gambar memotong layar HP <= 350px, disesuaikan di TODO 3 */
     height: auto;
     border-radius: 24px;
     box-shadow: 0 20px 40px rgba(0,0,0,0.08);
