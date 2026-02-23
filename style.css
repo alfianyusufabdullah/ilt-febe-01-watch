@@ -207,11 +207,6 @@ body {
     .hero-image {
         justify-content: center;
     }
-
-    /* Memastikan layar sedang tetap rapi saat TODO 5 selesai digunakan (grid) */
-    .features-grid {
-        /* grid-template-columns: repeat(2, 1fr); dihapus agar relevan dengan TODO 5 */
-    }
 }
 
 /* TODO 6: Buat responsive layout (Media Query) untuk layar maksimal 768px (Mobile/Tablet) agar layout fitur menjadi vertikal (satu kolom) */
