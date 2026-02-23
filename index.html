@@ -6,36 +6,58 @@
     <!-- /** TODO 1: Tambahkan tag meta viewport untuk memastikan web responsive di perangkat mobile **/ -->
     <!-- Contoh: <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
 
-    <title>Vortex Smartwatch - Landing Page</title>
+    <title>Vortex Smartwatch</title>
+
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- /** TODO 2: Hubungkan external CSS file (style.css) menggunakan tag <link> **/ -->
-
 </head>
 
 <body>
     <header class="header">
-        <h1>Vortex Watch</h1>
+        <div class="logo">VORTEX</div>
         <nav>
             <ul class="nav-menu">
                 <li><a href="#features">Fitur</a></li>
-                <li><a href="#buy">Beli Sekarang</a></li>
+                <li><a href="#buy" class="btn-primary">Beli Sekarang</a></li>
             </ul>
         </nav>
     </header>
 
     <main class="main-content">
         <section class="hero">
-            <h2>Masa Depan di Pergelangan Tangan Anda</h2>
-            <p>Smartwatch canggih dengan desain elegan dan baterai tahan lama.</p>
+            <div class="hero-text">
+                <h2>Teknologi dalam Genggaman.</h2>
+                <p>Desain minimalis dengan fitur pelacakan kesehatan terlengkap untuk menemani aktivitas harian Anda.
+                </p>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?q=80&w=600&auto=format&fit=crop"
+                    alt="Vortex Smartwatch" class="watch-img">
+            </div>
         </section>
 
         <section id="features" class="features-section">
-            <h3>Fitur Unggulan</h3>
+            <div class="section-title">
+                <h3>Esensi Keseharian</h3>
+            </div>
             <!-- /** TODO 3: Lengkapi daftar fitur di bawah ini menggunakan tag HTML untuk list terurut atau tidak terurut (<ul> atau <ol> beserta <li>) **/ -->
             <div class="features-grid">
-                <div class="feature-item">Waterproof 50m</div>
-                <div class="feature-item">Monitor Detak Jantung</div>
-                <div class="feature-item">Pelacakan Tidur</div>
+                <div>
+                    <h4>Tahan Air 50m</h4>
+                    <p>Aman digunakan saat berenang atau cuaca hujan.</p>
+                </div>
+                <div>
+                    <h4>Monitor Detak Jantung</h4>
+                    <p>Pemantauan akurat sepanjang waktu.</p>
+                </div>
+                <div>
+                    <h4>Pelacakan Tidur</h4>
+                    <p>Pahami kualitas istirahat Anda setiap malam.</p>
+                </div>
             </div>
         </section>
     </main>
