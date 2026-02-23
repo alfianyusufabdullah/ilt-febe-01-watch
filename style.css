@@ -33,7 +33,7 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-/* Header */
+/* TODO 4: Ubah class .header agar elemen di dalamnya sejajar secara horizontal */
 .header {
     background: rgba(255, 255, 255, 0.9);
     backdrop-filter: blur(10px);
@@ -152,6 +152,7 @@ body {
     letter-spacing: -0.01em;
 }
 
+/* TODO 5: Buat layout pada .features-grid agar masing-masing item tampil berjajar rapi ke samping pada layar desktop */
 .features-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -206,11 +207,9 @@ body {
         justify-content: center;
     }
 
-    .features-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
 }
 
+/* TODO 6: Buat responsive layout (Media Query) untuk layar maksimal 768px (Mobile/Tablet) agar layout fitur (.features-grid) menjadi vertikal (satu kolom) */
 @media (max-width: 768px) {
     .header {
         flex-direction: column;
