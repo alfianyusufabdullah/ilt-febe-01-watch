@@ -152,6 +152,9 @@ body {
 
 /* TODO 5: Buat layout grid atau flexbox pada .features-grid agar masing-masing item tampil berjajar rapi ke samping pada layar desktop */
 .features-grid {
+    list-style: none;
+    padding: 0;
+    margin: 0;
     /* Tambahkan styling layout di sini */
 }
 
